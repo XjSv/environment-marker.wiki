@@ -1,0 +1,26 @@
+Upon installation you will notice an icon that looks like this <img width="32" src="https://github.com/XjSv/environment-marker/blob/master/images/environment-marker-icon-green.jpg"> or like this <img width="32" src="https://github.com/XjSv/environment-marker/blob/master/images/environment-marker-icon-red.jpg"> if you have more than `10` tabs open.
+
+When you click it a window opens up that looks like this.
+<p align="left">
+  <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/1-environment-marker-ui-empty.jpg">
+</p>
+
+**Input Descriptions**
+* URL Fragment - Part of the URL to match (e.g. 'dev.', 'qa.', 'stage.').
+* Label - The label that will show on the ribbon.
+* Color - The color of the ribbon.
+* Position - The position of the ribbon.
+
+<p align="left">
+  <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/2-environment-marker-ui-data-input.jpg">
+</p>
+
+To delete simply click the Trash icon.
+<p align="left">
+  <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/3-environment-marker-ui-filled.jpg">
+</p>
+
+To edit click on a marker row to enable inline editing.
+<p align="left">
+  <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/4-environment-marker-ui-inline-edit.jpg">
+</p>
