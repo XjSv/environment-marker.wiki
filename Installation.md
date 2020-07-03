@@ -1,6 +1,6 @@
 ### 1 - Build & Install From File
 
-**Note:** A pre-built file is located in: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker.zip">build/environment-marker.zip</a>
+**Note:** The latest pre-built file is located in: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker.zip">build/environment-marker.zip</a>
 
 To build it simply compress the following files/folders using Zip.
 
