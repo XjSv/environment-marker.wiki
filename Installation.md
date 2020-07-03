@@ -1,8 +1,10 @@
 ### 1 - Build & Install From File
 
-**Note:** The latest pre-built file is located in: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker.zip">build/environment-marker.zip</a>
+**Note** 
+- The latest pre-built file is located in: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker.zip">build/environment-marker.zip</a>. This file might not necessarily be released to the public yet via <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/">Addons.mozilla.org (AMO)</a>.
+- The [latest public release](https://github.com/XjSv/environment-marker/releases/latest) can be downloaded from the [releases](https://github.com/XjSv/environment-marker/releases) page.
 
-To build it simply compress the following files/folders using Zip.
+Otherwise to build it manually simply compress the following files/folders using Zip.
 
 - images/
 - popup/
