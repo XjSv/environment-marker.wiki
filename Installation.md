@@ -1,26 +1,28 @@
-### 1 - Build & Install From File
+### 1 - Install From Firefox.com or the Chrome Web Store (Recommended)
+- Firefox: <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/addon/environment-marker/">Environment Marker on Addons.mozilla.org (AMO)</a>
+- Chrome: <a target="_blank" href="https://chrome.google.com/webstore/detail/environment-marker/cjnmfjkimfbollcepfbhpahipampinhb">Environment Marker on Chrome Web Store</a>
 
-**Note** 
-- The latest pre-built file is located in: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker.zip">build/environment-marker.zip</a>. This file might not necessarily be released to the public yet via <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/">Addons.mozilla.org (AMO)</a>.
-- The [latest public release](https://github.com/XjSv/environment-marker/releases/latest) can be downloaded from the [releases](https://github.com/XjSv/environment-marker/releases) page.
+### 2 - Build & Install From File (Firefox)
 
-Otherwise to build it manually simply compress the following files/folders using Zip.
+**Note:** Pre-built files are available for: 
+- Firefox: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker-firefox.zip">build/environment-marker-firefox.zip</a>
+- Chrome: <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker-chrome.zip">build/environment-marker-chrome.zip</a>
 
-- images/
-- popup/
-- background.js
-- content-script.js
-- content-style.css
-- manifest.json
+**Step 1** - Build it
+1. Install dependencies
+    ``` bash
+    npm install
+    ```
+2. Run the build script
+    ``` bash
+    npm run build
+    ```
 
-**Step 1** - Navigate to: `about:addons`
+**Step 2** - Navigate to: `about:addons`
 
-**Step 2** - Choose the "Install Add-on From File..."
+**Step 3** - Choose the "Install Add-on From File..."
 <p align="center">
   <img width="800" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/Install-From-File.jpg">
 </p>
 
-**Step 3** - Select build/environment-marker.zip
-
-### 2 - Install From Firefox.com
-<a target="_blank" href="https://addons.mozilla.org/en-US/firefox/addon/environment-marker/">Environment Marker on Addons.mozilla.org (AMO)</a>
+**Step 4** - Select build/environment-marker-firefox.zip.
