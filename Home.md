@@ -1,7 +1,7 @@
 <!-- PROJECT LOGO -->
 <p align="center">
   <a href="https://github.com/XjSv/environment-marker">
-    <img src="images/icons/environment-marker-256.png" alt="Logo" width="256" height="256">
+    <img src="https://github.com/XjSv/environment-marker/blob/master/images/icons/environment-marker-256.png" alt="Logo" width="256" height="256">
   </a>
 
   <h3 align="center">Environment Marker</h3>
