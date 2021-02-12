@@ -10,7 +10,7 @@
     A Browser Addon
     <br />
     <br />
-    <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/addon/environment-marker/">Firefox Addons</a>
+    <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/addon/environment-marker?utm_source=github&utm_medium=social&utm_content=get-the-addon-link&utm_campaign=github">Firefox Addons</a>
     .
     <a target="_blank" href="https://chrome.google.com/webstore/detail/environment-marker/cjnmfjkimfbollcepfbhpahipampinhb">Chrome Web Store</a>
     ·
@@ -51,11 +51,16 @@ Currently this extension supports Firefox and Chrome. Plans are in place to also
   - environment-marker
   
 * **Configurable Ribbon Positions** - Choose where to position the ribbon (top left, top right, bottom left, bottom right).
+* **Configurable Ribbon Sizes** - Choose one of 5 sizes (extra small, small, normal, large, extra large).
 * **Ribbon Labels** - Displays a label on the ribbon.
+* **Import/Export** - Export and import ribbon configurations.
+* **Multilingual Support** - Currently supports English, Spanish, German & French.
+* **Reusable Color Swatch** - The last 7 colors used will be available from the color swatch.
 * **Tab Counter** - Displays the number of open tabs. Color is green when under 10 tabs and red when above. I plan to make this configurable in the future.
 
 ### Built With
-* [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/)
 * [Font Awesome](https://fontawesome.com/)
 * [Pickr](https://simonwep.github.io/pickr/)
+* [Bootstrap 4](https://getbootstrap.com/)
+* [jQuery](https://jquery.com/)
 * [WebExtension browser API Polyfill](https://github.com/mozilla/webextension-polyfill/)
