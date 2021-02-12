@@ -9,7 +9,8 @@ When you click it a window opens up that looks like this.
 * URL Fragment - Part of the URL to match (e.g. 'dev.', 'qa.', 'stage.').
 * Label - The label that will show on the ribbon.
 * Color - The color of the ribbon.
-* Position - The position of the ribbon.
+* Size - Choose one of 5 sizes (extra small, small, normal, large, extra large).
+* Position - Choose where to position the ribbon (top left, top right, bottom left, bottom right)..
 
 <p align="left">
   <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/2-environment-marker-ui-data-input.jpg">
