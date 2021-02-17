@@ -10,7 +10,7 @@
     A Browser Addon
     <br />
     <br />
-    <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/addon/environment-marker?utm_source=github&utm_medium=social&utm_content=get-the-addon-link&utm_campaign=github">Firefox Addons</a>
+    <a target="_blank" href="https://addons.mozilla.org/en-US/firefox/addon/environment-marker?utm_source=github&utm_medium=referral&utm_content=get-the-addon-link&utm_campaign=github">Firefox Addons</a>
     .
     <a target="_blank" href="https://chrome.google.com/webstore/detail/environment-marker/cjnmfjkimfbollcepfbhpahipampinhb">Chrome Web Store</a>
     ·
@@ -25,9 +25,7 @@
 ## About The Project
 
 <p align="center">
-  <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/1-environment-marker-ui-empty.jpg">
   <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/2-environment-marker-ui-data-input.jpg">
-  <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/3-environment-marker-ui-filled.jpg">
   <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/4-environment-marker-ui-inline-edit.jpg">
 </p>
 
