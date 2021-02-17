@@ -11,7 +11,7 @@
 
 ## RegExp Support
 
-When this option is enabled the URL fragment can be used with RegExp instead of searching using indexOf. Type your RegExp into the URL fragment field without the boundaries characters. For example if you want `/*.google.com/`, type `*.google.com`
+When this option is enabled the URL fragment can be used with RegExp instead of searching using indexOf. Type your RegExp into the URL fragment field without the boundaries characters. For example if you want `/*.google.com/`, type `*.google.com`.
 
 
 
