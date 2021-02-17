@@ -6,7 +6,7 @@ When you click it a window opens up that looks like this.
 </p>
 
 **Input Descriptions**
-* URL Fragment - Part of the URL to match (e.g. 'dev.', 'qa.', 'stage.').
+* URL Fragment - Part of the URL to match (e.g. 'dev.', 'qa.', 'stage.'). If RegExp is enabled, regular expressions can be used (e.g. `*.google.com`).
 * Label - The label that will show on the ribbon.
 * Color - The color of the ribbon.
 * Size - Choose one of 5 sizes (extra small, small, normal, large, extra large).
