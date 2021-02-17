@@ -2,6 +2,10 @@
   <img width="600" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/5-environment-marker-import-export-firefox.jpg">
 </p>
 
+## Options
+- [Export & Import](#export--import)
+- [RegExp Support](#regexp-support)
+
 ## Export & Import
 
 * To export all ribbons click the "Export" button and save the `ribbons.json` file.  
