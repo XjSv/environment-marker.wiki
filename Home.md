@@ -29,12 +29,12 @@
   <img width="410" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/4-environment-marker-ui-inline-edit.jpg">
 </p>
 
-A browser WebExtension that adds a color marker (ribbon) to the page depending on whether the URL contains a given string (e.g. 'ht<span>tp://</span>dev-', 'ht<span>tp://</span>qa-',  'ht<span>tp://</span>prod-'). It uses JavaScript's indexOf to determine if the string is found.
+A browser WebExtension that adds a color marker (ribbon) to the page depending on whether the URL contains a given string (e.g. 'ht<span>tp://</span>dev-', 'ht<span>tp://</span>qa-',  'ht<span>tp://</span>prod-'). 
 Currently this extension supports Firefox and Chrome. Plans are in place to also support Safari in the near future.
 
 ### Browser Support
 - Firefox
-- Chrome
+- Chrome & Chromium based browser such as Brave
 - Safari (coming soon...)
 
 ### Features
@@ -47,6 +47,8 @@ Currently this extension supports Firefox and Chrome. Plans are in place to also
   - ht<span>tp://</span>qa.
   - ht<span>tp://</span>prod.
   - environment-marker
+  - *.google.com
+  - (?<!books).google.com
   
 * **Configurable Ribbon Positions** - Choose where to position the ribbon (top left, top right, bottom left, bottom right).
 * **Configurable Ribbon Sizes** - Choose one of 5 sizes (extra small, small, normal, large, extra large).
@@ -63,3 +65,4 @@ Currently this extension supports Firefox and Chrome. Plans are in place to also
 * [Bootstrap 4](https://getbootstrap.com/)
 * [jQuery](https://jquery.com/)
 * [WebExtension browser API Polyfill](https://github.com/mozilla/webextension-polyfill/)
+* [he](https://github.com/mathiasbynens/he)
