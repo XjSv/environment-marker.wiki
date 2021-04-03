@@ -25,4 +25,4 @@
   <img width="800" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/Install-From-File.jpg">
 </p>
 
-**Step 4** - Select build/environment-marker-firefox.zip.
+**Step 4** - Select <a target="_blank" href="https://github.com/XjSv/environment-marker/blob/master/build/environment-marker-firefox.zip">build/environment-marker-firefox.zip</a>.
