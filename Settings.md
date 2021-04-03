@@ -3,8 +3,17 @@
 </p>
 
 ## Options
-- [Export & Import](#export--import)
+- [Font Picker](#font-picker)
 - [RegExp Support](#regexp-support)
+- [Export & Import](#export--import)
+
+## Font Picker
+
+Fonts from Google Fonts are available globally. Changing the font will change the font for all ribbons by injecting the google font in the `head` of the document (e.g. https://fonts.googleapis.com/css?family=Aclonica&display=swap). 
+
+## RegExp Support
+
+When this option is enabled the URL fragment can be used with RegExp instead of searching using indexOf. Type your RegExp into the URL fragment field without the boundaries characters. For example if you want `/*.google.com/`, type `*.google.com`.
 
 ## Export & Import
 
@@ -12,10 +21,3 @@
 * To import ribbons select the previously exported `ribbons.json` file and click the "Import" button. 
 
 ### **WARNING:** Importing will override all previously configured ribbons!
-
-## RegExp Support
-
-When this option is enabled the URL fragment can be used with RegExp instead of searching using indexOf. Type your RegExp into the URL fragment field without the boundaries characters. For example if you want `/*.google.com/`, type `*.google.com`.
-
-
-
