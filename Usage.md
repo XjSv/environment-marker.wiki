@@ -9,7 +9,8 @@ When you click it a window opens up that looks like this.
 * URL Fragment - Part of the URL to match (e.g. 'dev.', 'qa.', 'stage.'). If RegExp is enabled, regular expressions can be used (e.g. `*.google.com`).
 * Label - The label that will show on the ribbon.
 * Color - The color of the ribbon.
-* Size - Choose one of 5 sizes (extra small, small, normal, large, extra large).
+* Font Size - Choose one of 5 sizes (10px, 12px, 14px, 16px, 18px).
+* Ribbon Size - Choose one of 5 sizes (extra small, small, normal, large, extra large).
 * Position - Choose where to position the ribbon (top left, top right, bottom left, bottom right)..
 
 <p align="left">
