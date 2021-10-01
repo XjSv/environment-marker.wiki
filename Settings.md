@@ -5,6 +5,7 @@
 ## Options
 - [Font Picker](#font-picker)
 - [RegExp Support](#regexp-support)
+- [Tab Counter](#tab-counter)
 - [Export & Import](#export--import)
 
 ## Font Picker
@@ -14,6 +15,10 @@ Fonts from Google Fonts are available globally. Changing the font will change th
 ## RegExp Support
 
 When this option is enabled the URL fragment can be used with RegExp instead of searching using indexOf. Type your RegExp into the URL fragment field without the boundaries characters. For example if you want `/*.google.com/`, type `*.google.com`.
+
+## Tab Counter
+
+When this option is enabled the displays the number of open tabs on the extension icon. Color is green when under 10 tabs and red when above. I plan to make this configurable in the future.
 
 ## Export & Import
 
