@@ -1,4 +1,4 @@
-Upon installation you will notice an icon that looks like this <img width="32" src="https://github.com/XjSv/environment-marker/blob/master/images/environment-marker-icon-green.jpg"> or like this <img width="32" src="https://github.com/XjSv/environment-marker/blob/master/images/environment-marker-icon-red.jpg"> if you have more than `10` tabs open.
+To enable the Tab Counter which looks like this: <img width="32" src="https://github.com/XjSv/environment-marker/blob/master/images/environment-marker-icon-green.jpg"> or like this <img width="32" src="https://github.com/XjSv/environment-marker/blob/master/images/environment-marker-icon-red.jpg"> if you have more than `10` tabs open, see [Tab Counter Settings](https://github.com/XjSv/environment-marker/wiki/Settings#tab-counter).
 
 When you click it a window opens up that looks like this.
 <p align="left">
