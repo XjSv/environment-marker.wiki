@@ -3,8 +3,10 @@ To enable the Tab Counter which looks like this: <img width="32" src="https://gi
 To enable the Favicon Marker which looks like this: 
 <p align="left">
   <img width="225" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/Favicon-Marker-Example.jpg">
-</p>
+</p>    
+
 See [Favicon Marker Settings](https://github.com/XjSv/environment-marker/wiki/Settings#favicon-marker).
+
 
 When you click it a window opens up that looks like this.
 <p align="left">
