@@ -29,8 +29,6 @@ When this option is enabled the [Favicon](https://en.wikipedia.org/wiki/Favicon)
   <img width="225" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/Favicon-Marker-Example.jpg">
 </p>
 
-
-
 ## Export & Import
 
 * To export all ribbons click the "Export" button and save the `ribbons.json` file.  
