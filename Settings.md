@@ -1,5 +1,5 @@
 <p align="left">
-  <img width="600" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/5-environment-marker-import-export-firefox.jpg">
+  <img width="600" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/5-environment-marker-options-firefox">
 </p>
 
 ## Options
