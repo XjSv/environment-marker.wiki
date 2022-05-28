@@ -23,7 +23,13 @@ When this option is enabled the displays the number of open tabs on the extensio
 
 ## Favicon Marker
 
-When this option is enabled 
+When this option is enabled the [Favicon](https://en.wikipedia.org/wiki/Favicon) of the website will be marked with a circle of the same color as the ribbon. This does not work all of the time due to the way some websites generate their favicons. This uses the open source https://github.com/ejci/favico.js library and any issues related to it can be tracked there.
+
+<p align="left">
+  <img width="225" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/Favicon-Marker-Example.jpg">
+</p>
+
+
 
 ## Export & Import
 
