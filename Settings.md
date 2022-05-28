@@ -1,11 +1,12 @@
 <p align="left">
-  <img width="600" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/5-environment-marker-options-firefox">
+  <img width="600" src="https://github.com/XjSv/environment-marker/blob/master/screenshots/5-environment-marker-options-firefox.jpg">
 </p>
 
 ## Options
 - [Font Picker](#font-picker)
 - [RegExp Support](#regexp-support)
 - [Tab Counter](#tab-counter)
+- [Favicon Marker](#favicon--marker)
 - [Export & Import](#export--import)
 
 ## Font Picker
@@ -19,6 +20,10 @@ When this option is enabled the URL fragment can be used with RegExp instead of 
 ## Tab Counter
 
 When this option is enabled the displays the number of open tabs on the extension icon. Color is green when under 10 tabs and red when above. I plan to make this configurable in the future.
+
+## Favicon Marker
+
+When this option is enabled 
 
 ## Export & Import
 
